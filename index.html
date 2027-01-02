@@ -2,6 +2,12 @@
 <html lang="bn" data-theme="dark" translate="no">
   <head>
     <meta charset="UTF-8" />
+    <!-- Always use the secure address on the live domain (local previews are unaffected) -->
+    <script>
+      if (location.protocol === 'http:' && /(^|\.)masjidassiddique\.com$/.test(location.hostname)) {
+        location.replace('https:' + location.href.slice(5));
+      }
+    </script>
     <!-- The site has its own English button; automatic translation breaks its controls -->
     <meta name="google" content="notranslate" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -57,7 +63,7 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-CPXoCJbh.js"></script>
+    <script type="module" crossorigin src="./assets/index-CHyFlmGr.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-CwF12ei9.css">
   </head>
   <body>

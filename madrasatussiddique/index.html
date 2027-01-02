@@ -2,6 +2,12 @@
 <html lang="bn" data-theme="light">
   <head>
     <meta charset="UTF-8" />
+    <!-- Always use the secure address on the live domain (local previews are unaffected) -->
+    <script>
+      if (location.protocol === 'http:' && /(^|\.)masjidassiddique\.com$/.test(location.hostname)) {
+        location.replace('https:' + location.href.slice(5));
+      }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>মাদরাসাতুস সিদ্দীক (রা.) — মসজিদ ভিত্তিক আধুনিক ও দ্বীনি শিক্ষা প্রতিষ্ঠান</title>
     <meta
